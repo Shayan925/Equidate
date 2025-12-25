@@ -1,5 +1,12 @@
 # Equidate
 
+### Screenshot
+![My Image](https://github.com/Shayan925/Equidate/blob/main/screenshot.webp)
+
+
+### YouTube demo
+[Here](https://youtube.com/shorts/V5kZg6J34rg?feature=share)
+
 ## Product Vision
 
 #### Description of Product:
@@ -109,13 +116,6 @@ gantt
     Final software release (GitLab)       :milestone, 2025-12-02, 0d
 ```
 
-### Screenshot
-
-
-
-### YouTube demo
-
-[Here](https://youtube.com/shorts/V5kZg6J34rg?feature=share)
 
 ### Acknowledgements
 
@@ -229,10 +229,9 @@ The `androidApp/` directory contains the code for the Android app (Kotlin / Jetp
 ## Design documents
 
 ### ERD diagram
-
-
+![My Image](erd_diagram.png)
 
 ### Class diagrams
-
+![My Image](class_diagrams.png)
 
 

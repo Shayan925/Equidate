@@ -1,0 +1,5 @@
+<!-- src/commonMain/resources/MR/strings.xml -->
+<resources>
+    <string name="hello">Hello</string>
+</resources>
+
